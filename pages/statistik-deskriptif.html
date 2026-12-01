@@ -74,6 +74,9 @@
         </div>
         <label for="data-input" class="block text-xs text-slate-400 mb-2">Pisahkan angka dengan koma, spasi, titik koma, atau baris baru</label>
         <textarea id="data-input" rows="10" class="w-full rounded-xl bg-slate-950 border border-slate-700 px-4 py-3 font-mono text-sm focus:outline-none focus:border-brand-500" placeholder="Contoh: 68, 72, 75, 80, 80, 85"></textarea>
+        <label for="csv-input" class="block text-xs text-slate-400 mt-4 mb-2">Atau unggah file CSV/TXT</label>
+        <input id="csv-input" type="file" accept=".csv,.txt,text/csv,text/plain" class="w-full text-xs text-slate-400 file:mr-3 file:rounded-lg file:border-0 file:bg-slate-800 file:px-3 file:py-2 file:text-xs file:font-semibold file:text-slate-200 hover:file:bg-slate-700">
+        <p id="file-status" class="mt-2 text-xs text-slate-400" role="status"></p>
         <p id="data-error" class="hidden mt-2 text-xs text-rose-300"></p>
         <div class="grid grid-cols-2 gap-3 mt-4">
           <button id="btn-hitung-deskriptif" class="py-2.5 rounded-xl bg-brand-600 hover:bg-brand-500 text-white text-sm font-bold">Hitung</button>
@@ -98,11 +101,19 @@
             <div class="flex justify-between border-b border-slate-800 pb-2"><span class="text-slate-400">Rentang (Range)</span><strong id="out-range" class="text-white">-</strong></div>
             <div class="flex justify-between border-b border-slate-800 pb-2"><span class="text-slate-400">Kuartil Bawah (Q1)</span><strong id="out-q1" class="text-white">-</strong></div>
             <div class="flex justify-between border-b border-slate-800 pb-2"><span class="text-slate-400">Kuartil Atas (Q3)</span><strong id="out-q3" class="text-white">-</strong></div>
+            <div class="flex justify-between border-b border-slate-800 pb-2"><span class="text-slate-400">Interquartile Range (IQR)</span><strong id="out-iqr" class="text-white">-</strong></div>
             <div class="flex justify-between border-b border-slate-800 pb-2"><span class="text-slate-400">Varians Sampel</span><strong id="out-var-sample" class="text-white">-</strong></div>
             <div class="flex justify-between border-b border-slate-800 pb-2"><span class="text-slate-400">Varians Populasi</span><strong id="out-var-population" class="text-white">-</strong></div>
             <div class="flex justify-between border-b border-slate-800 pb-2"><span class="text-slate-400">Standar Deviasi Sampel</span><strong id="out-sd-sample" class="text-white">-</strong></div>
             <div class="flex justify-between border-b border-slate-800 pb-2"><span class="text-slate-400">Standar Deviasi Populasi</span><strong id="out-sd-population" class="text-white">-</strong></div>
+            <div class="sm:col-span-2 border-b border-slate-800 pb-2">
+              <span class="text-slate-400">Deteksi outlier (batas bawah - batas atas)</span>
+              <strong id="out-outlier-bounds" class="block mt-1 text-white">-</strong>
+              <span class="text-slate-400">Jumlah: </span><strong id="out-outlier-count" class="text-white">-</strong>
+              <span class="ml-2 text-slate-400">Nilai: </span><strong id="out-outlier-values" class="text-white">-</strong>
+            </div>
           </div>
+          <p class="mt-4 text-xs text-slate-500">Kuartil dihitung dengan interpolasi linear pada posisi (n - 1) × p.</p>
         </section>
 
         <section class="bg-slate-900 rounded-2xl border border-slate-800 p-5">
