@@ -84,17 +84,6 @@ html.dark .card-shadow {
     font-size: 0.95rem;
   }
 
-  #btn-link-deskriptif {
-    width: 37px;
-    height: 37px;
-    justify-content: center;
-    padding: 0;
-  }
-
-  #btn-link-deskriptif span {
-    display: none;
-  }
-
   header nav[aria-label="Tabs Modul"] {
     width: 100%;
     overflow-x: auto;
