@@ -182,9 +182,9 @@ function renderFrequencyChart(frequencies) {
   chart.innerHTML = entries.map(([value, frequency]) => {
     const width = Math.max(8, (frequency / maximum) * 100);
     return `
-      <div class="grid grid-cols-[70px_minmax(0,1fr)_38px] items-center gap-3 text-xs">
+      <div class="grid grid-cols-[52px_minmax(0,1fr)_24px] items-center gap-2 text-xs">
         <span class="font-mono text-slate-300">${formatNumber(value)}</span>
-        <div class="h-6 rounded-md bg-slate-950 overflow-hidden">
+        <div class="h-5 rounded-md bg-slate-950 overflow-hidden">
           <div class="h-full rounded-md bg-gradient-to-r from-brand-600 to-cyan-500" style="width:${width}%"></div>
         </div>
         <strong class="text-right text-slate-300">${frequency}</strong>
