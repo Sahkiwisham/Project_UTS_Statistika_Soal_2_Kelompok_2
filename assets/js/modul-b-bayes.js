@@ -132,7 +132,7 @@ function calculateBayes() {
       <br><br>
       Ketika sistem memberikan tanda <strong class="text-white">"${labelE}"</strong>, peluang bahwa objek/kejadian tersebut benar-benar merupakan <strong class="text-white">"${labelH}"</strong> (<span class="font-mono text-brand-300">P(H|E)</span>) adalah sebesar <strong class="text-white text-base">${fmtPct(posteriorPHE)}</strong> (<span class="font-mono text-emerald-400 font-bold">${fmtDec(posteriorPHE)}</span>).
       <br><br>
-      Sebaliknya, sekitar <strong class="text-white">${fmtPct(posteriorFalseAlarm)}</strong> (<span class="font-mono text-rose-300">${fmtDec(posteriorFalseAlarm)}</span>) dari tanda yang muncul tersebut adalah alarm palsu (false positive), yaitu kondisi ketika sistem mendeteksi tanda namun hipotesis aslinya sebenarnya sah/aman.
+      Sebaliknya, sekitar <strong class="text-white">${fmtPct(posteriorFalseAlarm)}</strong> (<span class="font-mono text-amber-700">${fmtDec(posteriorFalseAlarm)}</span>) dari tanda yang muncul tersebut adalah alarm palsu (false positive), yaitu kondisi ketika sistem mendeteksi tanda namun hipotesis aslinya sebenarnya sah/aman.
     `;
   }
 
@@ -150,7 +150,7 @@ function calculateBayes() {
 
       <div class="pt-2 border-t border-slate-800 text-slate-400">// Langkah 3: Hitung Irisan Positif Palsu (False Positives Joint Probability)</div>
       <div>P(E ∩ H') = P(E|H') × P(H')</div>
-      <div class="text-rose-400 font-semibold">= ${fmtDec(pehPrime)} × ${fmtDec(phPrime)} = <span class="font-bold text-rose-300">${fmtDec(pJointFalsePos, 6)}</span> (${fmtPct(pJointFalsePos)})</div>
+      <div class="text-amber-700 font-semibold">= ${fmtDec(pehPrime)} × ${fmtDec(phPrime)} = <span class="font-bold text-amber-700">${fmtDec(pJointFalsePos, 6)}</span> (${fmtPct(pJointFalsePos)})</div>
 
       <div class="pt-2 border-t border-slate-800 text-slate-400">// Langkah 4: Hukum Probabilitas Total untuk Bukti P(E) (Penyebut Bayes)</div>
       <div>P(E) = P(E ∩ H) + P(E ∩ H')</div>

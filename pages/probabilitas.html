@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="id" class="dark">
+<html lang="id">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -70,7 +70,7 @@
           <div>
             <div class="flex items-center space-x-2">
               <h1 class="text-lg font-bold text-white tracking-tight">Kalkulator Probabilitas</h1>
-              <span class="text-[10px] font-semibold uppercase tracking-wider bg-brand-950 text-brand-300 px-2 py-0.5 rounded-full border border-brand-800/80">Dark Mode</span>
+              <span class="text-[10px] font-semibold uppercase tracking-wider bg-brand-950 text-brand-300 px-2 py-0.5 rounded-full border border-brand-800/80">Light Mode</span>
             </div>
             <p class="text-xs text-slate-400 hidden sm:block">Perhitungan Peluang Dasar, Bersyarat, &amp; Teorema Bayes Terapan</p>
           </div>
@@ -377,7 +377,7 @@
               <!-- Dynamically populated -->
             </div>
 
-            <!-- Interactive SVG Venn Diagram (Dark Mode Styled) -->
+            <!-- Interactive SVG Venn Diagram (Light Mode Styled) -->
             <div>
               <div class="flex items-center justify-between mb-2">
                 <span class="text-xs font-bold text-slate-300 uppercase tracking-wide">Ilustrasi Diagram Venn:</span>
@@ -385,19 +385,19 @@
               </div>
               <div class="bg-slate-950 rounded-xl p-4 border border-slate-800 flex flex-col items-center justify-center relative overflow-hidden">
                 <svg id="svg-venn" viewBox="0 0 400 200" class="w-full max-w-md h-auto">
-                  <rect width="400" height="200" fill="#090d16" rx="8" stroke="#1e293b" stroke-width="1"/>
+                  <rect width="400" height="200" fill="#f8fafc" rx="8" stroke="#cbd5e1" stroke-width="1"/>
                   <text x="15" y="25" fill="#64748b" font-size="12" font-family="sans-serif">Ruang Sampel S (1.0)</text>
                   
                   <!-- Circle A -->
-                  <circle id="venn-circle-a" cx="160" cy="105" r="60" fill="rgba(99, 102, 241, 0.45)" stroke="#818cf8" stroke-width="2" class="transition-all duration-300"/>
+                  <circle id="venn-circle-a" cx="160" cy="105" r="60" fill="rgba(13, 148, 136, 0.28)" stroke="#0f766e" stroke-width="2" class="transition-all duration-300"/>
                   
                   <!-- Circle B -->
-                  <circle id="venn-circle-b" cx="240" cy="105" r="60" fill="rgba(59, 130, 246, 0.45)" stroke="#60a5fa" stroke-width="2" class="transition-all duration-300"/>
+                  <circle id="venn-circle-b" cx="240" cy="105" r="60" fill="rgba(30, 58, 138, 0.24)" stroke="#1e3a8a" stroke-width="2" class="transition-all duration-300"/>
                   
                   <!-- Labels -->
-                  <text id="venn-label-a" x="125" y="110" fill="#ffffff" font-size="12" font-weight="bold" text-anchor="middle" font-family="sans-serif">A</text>
-                  <text id="venn-label-b" x="275" y="110" fill="#ffffff" font-size="12" font-weight="bold" text-anchor="middle" font-family="sans-serif">B</text>
-                  <text id="venn-label-ab" x="200" y="110" fill="#fef08a" font-size="11" font-weight="bold" text-anchor="middle" font-family="sans-serif">A ∩ B</text>
+                  <text id="venn-label-a" x="125" y="110" fill="#1e293b" font-size="12" font-weight="bold" text-anchor="middle" font-family="sans-serif">A</text>
+                  <text id="venn-label-b" x="275" y="110" fill="#1e293b" font-size="12" font-weight="bold" text-anchor="middle" font-family="sans-serif">B</text>
+                  <text id="venn-label-ab" x="200" y="110" fill="#854d0e" font-size="11" font-weight="bold" text-anchor="middle" font-family="sans-serif">A ∩ B</text>
                 </svg>
                 <div class="flex items-center space-x-4 mt-2 text-[11px] text-slate-400">
                   <span class="flex items-center space-x-1.5"><span class="w-2.5 h-2.5 rounded-full bg-indigo-500 inline-block shadow-sm shadow-indigo-500/50"></span><span>Kejadian A</span></span>
@@ -575,7 +575,7 @@
                       <span class="w-2.5 h-2.5 rounded-full bg-rose-500 inline-block shadow-sm shadow-rose-500/50"></span>
                       <span>False Positive P(E|H') — Alarm Palsu</span>
                     </label>
-                    <span id="badge-bayes-peh-prime-pct" class="text-xs font-semibold px-2 py-0.5 rounded bg-rose-950 text-rose-300 border border-rose-800/80 font-mono">3.00%</span>
+                    <span id="badge-bayes-peh-prime-pct" class="text-xs font-semibold px-2 py-0.5 rounded bg-amber-950 text-amber-700 border border-amber-800/50 font-mono">3.00%</span>
                   </div>
                   <div class="relative">
                     <input type="number" id="bayes-peh-prime" min="0" max="100" step="any" value="0.03" placeholder="0.03 atau 3%" class="w-full px-4 py-2.5 rounded-xl border border-slate-700 bg-slate-950 text-white focus:border-brand-500 focus:ring-4 focus:ring-brand-500/20 font-mono text-sm transition-all outline-none">
@@ -731,7 +731,7 @@
                   <div class="mt-2 space-y-1.5 pl-2 border-l-2 border-slate-700">
                     <div class="flex justify-between text-slate-300">
                       <span>⚠ Salah Ditandai (False Positives):</span>
-                      <strong id="nf-fp" class="font-mono text-rose-400">276</strong>
+                      <strong id="nf-fp" class="font-mono text-amber-700">276</strong>
                     </div>
                     <div class="flex justify-between text-slate-400">
                       <span>✓ Aman &amp; Lolos (True Negatives):</span>
@@ -750,11 +750,11 @@
                 </div>
                 <div class="w-full h-3 bg-slate-800 rounded-full overflow-hidden flex border border-slate-700/80">
                   <div id="nf-bar-tp" style="width: 72.73%" class="bg-indigo-500 h-full transition-all duration-300" title="True Positives (Benar Phishing)"></div>
-                  <div id="nf-bar-fp" style="width: 27.27%" class="bg-rose-500 h-full transition-all duration-300" title="False Positives (Alarm Palsu)"></div>
+                  <div id="nf-bar-fp" style="width: 27.27%" class="bg-amber-500 h-full transition-all duration-300" title="False Positives (Alarm Palsu)"></div>
                 </div>
                 <div class="flex items-center justify-between text-[10px] text-slate-400 mt-1">
                   <span class="flex items-center space-x-1"><span class="w-2 h-2 rounded-full bg-indigo-500 inline-block"></span><span>True Positives (Benar Phishing)</span></span>
-                  <span class="flex items-center space-x-1"><span class="w-2 h-2 rounded-full bg-rose-500 inline-block"></span><span>False Positives (Alarm Palsu)</span></span>
+                  <span class="flex items-center space-x-1"><span class="w-2 h-2 rounded-full bg-amber-500 inline-block"></span><span>False Positives (Alarm Palsu)</span></span>
                 </div>
               </div>
 
@@ -912,7 +912,7 @@
       <div>
         <span class="font-bold text-slate-200">Kalkulator Probabilitas &amp; Teorema Bayes</span>
         <span class="mx-2">•</span>
-        <span>HTML5, Tailwind CSS, &amp; ES6+ Dark Edition</span>
+        <span>HTML5, Tailwind CSS, &amp; ES6+ Light Edition</span>
       </div>
       <div class="text-slate-400">
         Dirancang untuk Pembelajaran Matematika Diskrit, Probabilitas, &amp; Sains Data
